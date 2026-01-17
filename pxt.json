@@ -9,7 +9,9 @@
         "pxt-sonar": "github:microsoft/pxt-sonar#v0.0.6",
         "ContinuousServo": "github:tinkertanker/pxt-continuous-servo#v0.0.6",
         "pxt-28byj-48-stepper": "github:tinkertanker/pxt-stepper-motor#v0.0.5",
-        "pxt-cutebotpro": "github:elecfreaks/pxt-cutebot-pro#v2.1.2"
+        "pxt-cutebotpro": "github:elecfreaks/pxt-cutebot-pro#v2.1.2",
+        "maqueen": "github:dfrobot/pxt-maqueen#v1.7.16",
+        "servo": "*"
     },
     "files": [
         "main.blocks",
