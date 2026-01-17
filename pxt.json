@@ -1,0 +1,45 @@
+{
+    "name": "(EV-microbit) best!",
+    "description": "",
+    "dependencies": {
+        "core": "*",
+        "bluetooth": "*",
+        "microphone": "*",
+        "pxt-motionbit": "github:cytrontechnologies/pxt-motionbit#v1.2.0",
+        "pxt-sonar": "github:microsoft/pxt-sonar#v0.0.6",
+        "ContinuousServo": "github:tinkertanker/pxt-continuous-servo#v0.0.6",
+        "pxt-28byj-48-stepper": "github:tinkertanker/pxt-stepper-motor#v0.0.5",
+        "pxt-cutebotpro": "github:elecfreaks/pxt-cutebot-pro#v2.1.2"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "branch": "v2.0.6",
+        "tag": "v2.0.6",
+        "commits": "https://github.com/microsoft/pxt-microbit/commits/78a06a90847a7a9564487f021a81b2a5b9885f2d",
+        "target": "8.0.18",
+        "pxt": "5.15.12",
+        "targetId": "microbit"
+    },
+    "supportedTargets": [
+        "microbit"
+    ],
+    "preferredEditor": "blocksprj",
+    "yotta": {
+        "config": {
+            "microbit-dal": {
+                "bluetooth": {
+                    "open": 1,
+                    "whitelist": 0,
+                    "security_level": null
+                }
+            }
+        }
+    }
+}
